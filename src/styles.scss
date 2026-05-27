@@ -1,0 +1,107 @@
+/* ============================================================
+   FEA Performance Dashboard — Global Styles & Design Tokens
+   ============================================================ */
+
+:root {
+  /* Brand / header gradient */
+  --header-dark: #0f2747;
+  --header-mid: #14457a;
+  --header-light: #1b86c4;
+
+  /* Surfaces */
+  --bg-app: #eef2f7;
+  --bg-card: #ffffff;
+  --bg-card-soft: #fbfcfe;
+  --bg-muted: #f4f7fb;
+  --bg-amber-soft: #fffaf0;
+  --bg-amber-row: #fffdf7;
+  --bg-blue-soft: #eef5ff;
+
+  /* Text */
+  --text-strong: #16263d;
+  --text-default: #2a3b52;
+  --text-muted: #6b7c93;
+  --text-faint: #97a6ba;
+
+  /* Status colors */
+  --status-red: #e23b3b;
+  --status-red-soft: #f8d7d7;
+  --status-amber: #f59e0b;
+  --status-green: #16a085;
+  --status-blue: #2486d6;
+  --status-teal: #14a085;
+
+  /* Bar colors */
+  --bar-red: #d94a4a;
+  --bar-green: #18a07e;
+  --bar-amber: #f5a623;
+
+  /* Lines / borders */
+  --border: #e4eaf2;
+  --border-soft: #eef2f7;
+
+  /* Shadows */
+  --shadow-card: 0 1px 3px rgba(20, 40, 70, 0.06), 0 6px 18px rgba(20, 40, 70, 0.05);
+  --shadow-hover: 0 4px 10px rgba(20, 40, 70, 0.10), 0 12px 28px rgba(20, 40, 70, 0.10);
+
+  /* Radii */
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font);
+  background: var(--bg-app);
+  color: var(--text-default);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, p {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c7d2e0;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aab9cc;
+}
+
+.app-shell {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 18px 22px 48px;
+}
+
+/* Generic card */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
